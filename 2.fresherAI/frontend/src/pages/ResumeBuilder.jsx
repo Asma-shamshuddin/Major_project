@@ -51,7 +51,7 @@ function ResumeBuilder({user , setUser}) {
             <div className='mx-auto flex h-12 max-w-7xl items-center justify-between px-3 sm:px-5'>
                 <div onClick={()=>navigate("/dashboard")}
                  className='flex cursor-pointer items-center gap-1.5'>
-                    <span className='text-sm font-extrabold sm:text-base text-purple-950'>Mirror Interview</span>
+                    <span className='text-sm font-extrabold sm:text-base text-purple-950'>AI Interview Platfrom</span>
                     <span className='hidden rounded bg-purple-100 px-1.5 py-0.5 text-[10px] text-purple-600 sm:block'>Resume Builder</span>
                 </div>
 

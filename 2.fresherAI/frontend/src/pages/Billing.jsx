@@ -61,7 +61,7 @@ if (!razorpayKey) {
                 amount: result.data.order.amount,
                 currency: result.data.order.currency,
 
-                name: "Mirror Interview",
+                name: "AI Interview Platfrom",
 
                 description: `${plan.title} - ${plan.coins} Interview Coins`,
                 order_id: result.data.order.id,
@@ -116,7 +116,7 @@ if (!razorpayKey) {
                         className='flex cursor-pointer items-center gap-1.5'
                     >
                         <span className='text-sm font-extrabold sm:text-base text-purple-950'>
-                            Mirror Interview
+                            AI Interview Platfrom
                         </span>
                         <span className='hidden rounded bg-purple-100 px-1.5 py-0.5 text-[10px] text-purple-600 sm:block'>
                             Interview Coins

@@ -49,7 +49,7 @@ function Sidebar({
                             initial={{ opacity: 0, x: -6 }}
                             animate={{ opacity: 1, x: 0 }}
                             transition={{ duration: 0.15 }}
-                            className='font-extrabold text-sm tracking-tight text-purple-600 whitespace-nowrap'>Mirror Interview</motion.span>
+                            className='font-extrabold text-sm tracking-tight text-purple-600 whitespace-nowrap'>AI Interview Platfrom</motion.span>
 
                     </div>
                 )}
